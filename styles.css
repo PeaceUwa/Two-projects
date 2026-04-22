@@ -1,0 +1,116 @@
+body{
+  background-image: url(/asset/photos/3d80d398-2dfe-4238-88d7-a529f56c8e71.jpeg);
+  font-family: segoe, sans-serif;
+  
+}
+
+/* TYPOGRAPHY */
+  .established, h1, h2, footer{
+   text-align: center;
+   font-style: italic;
+   
+ }
+ 
+ h1, h2{
+ font-family: 'Playfair Display', serif; 
+ }
+ 
+ h1 {
+   font-weight: 700;
+   font-size: 40px;
+   margin-bottom: 0;
+   margin-top: 0;
+ }
+ 
+ h2 {
+   font-size: 30px;
+   margin-top: 50px;
+ }
+ 
+ p {
+   font-size: 16px;
+ }
+
+
+  
+  
+
+.menu{
+background: burlywood;
+width: 80%;
+max-width: 500px;
+margin-left: auto;
+margin-right: auto;
+padding: 20px;
+}
+
+main{
+  margin-bottom: 50px;
+}
+ 
+ 
+ 
+ 
+
+ 
+  section p{
+   display: inline-block;
+   margin: 0;
+ }
+  
+  
+  .item{
+    display: block;
+    margin-bottom: 25px;
+  }
+  
+  
+ .flavor, .dessert{
+   text-align: left;
+  width: 70%;
+   
+   
+ }
+ 
+ .price{
+   text-align: right;
+   width: 28%;
+ 
+ }
+ 
+ hr{
+   height: 2px;
+   background: brown;
+   border-color: brown;
+   
+ }
+ 
+
+ /* FOOTER */
+ 
+ footer{
+   margin-top: -10px;
+ }
+ 
+ a{
+   color: blue;
+   transition: color o.3s ease;
+ }
+ 
+ 
+ a:link{
+   color: blue;
+ }
+ a:visited{
+   color: purple;
+ }
+ a:hover{
+   color: darkblue;
+ }
+ a:focus{
+   outline: 2px solid cyan;
+ }
+ 
+ a:active{
+   color: red;
+ }
